@@ -1,0 +1,50 @@
+phase,phase_group
+pre-design,Pre-design
+initiation,Pre-design
+scope development,Pre-design
+fundraising,Pre-design
+not fully funded,Pre-design
+pending,Other
+design,Design
+design build,Design
+design built,Design
+pre-construction phase,Procurement
+construction procurement,Procurement
+construction,Construction
+close-out,Close-out
+completed,Completed
+closed,Completed
+cancelled,Stopped
+terminated,Stopped
+withdrawn,Stopped
+defaulted,Stopped
+defunded,Stopped
+funding withdrawn,Stopped
+rescinded,Stopped
+on-hold,On hold
+inactive,On hold
+partner-managed,Other
+requirements contract,Other
+pass-through fund,Other
+lump sum,Other
+equipment,Other
+funding agreement,Other
+job order contract,Other
+holding code,Other
+consultant services,Other
+transferred,Other
+capitally ineligible,Other
+it project,Other
+real estate transaction,Other
+land acquisition,Other
+ifa,Other
+pre-lease,Other
+expense,Other
+property acquisition,Other
+non capital fund,Other
+land purchase,Other
+security project,Other
+overall misc,Other
+project renamed,Other
+n/a,Other
+fmsid changed,Other

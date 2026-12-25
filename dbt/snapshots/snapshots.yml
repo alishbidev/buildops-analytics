@@ -1,0 +1,15 @@
+version: 2
+
+snapshots:
+  - name: snap_schedules
+    description: >
+      Every version of every schedule: its phase, completion date, and whether the latest report still lists it.
+      Valid dates are report dates.
+    columns:
+      - {name: dbt_scd_id, data_tests: [unique, not_null]}
+      - name: schedule_key
+        data_tests:
+          - not_null
+          - unique:
+              name: one_open_version_per_schedule
+              config: {where: dbt_valid_to is null}

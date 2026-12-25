@@ -1,0 +1,62 @@
+version: 2
+
+models:
+  - name: int_project_reports
+    description: One row per report and project. Each budget counts once.
+    columns:
+      - {name: project_report_key, data_tests: [unique, not_null]}
+      - {name: schedule_count, description: Number of schedules listed for the project in this report.}
+      - {name: published_rows, description: Number of published rows this row was made from.}
+  - name: int_schedule_reports
+    description: One row per report and schedule.
+    columns:
+      - {name: schedule_report_key, data_tests: [unique, not_null]}
+      - name: reason
+        description: Why the date moved, in short words. Often empty.
+        data_tests:
+          - dbt_utils.expression_is_true:
+              arguments: {expression: "<> 'Not mapped'"}
+              config: {severity: warn, where: reason is not null}
+  - name: int_budget_points
+    description: One budget per project and month since 2006.
+    data_tests:
+      - dbt_utils.unique_combination_of_columns:
+          arguments:
+            combination_of_columns: [project_key, month_id]
+  - name: int_schedules_now
+    description: The last known state of every schedule. Feeds the snapshot.
+    columns:
+      - {name: schedule_key, data_tests: [unique, not_null]}
+
+unit_tests:
+  - name: a_budget_counts_once
+    description: Two schedules repeat one budget of 100. The project must have 100, not 200.
+    model: int_project_reports
+    overrides:
+      macros: {is_incremental: false}
+    given:
+      - input: ref('stg_project_reports')
+        rows:
+          - {project_key: DDC-A, schedule_key: DDC-1, report_id: '202609', total_budget: 100}
+          - {project_key: DDC-A, schedule_key: DDC-2, report_id: '202609', total_budget: 100}
+          - {project_key: DDC-B, schedule_key: null, report_id: '202609', total_budget: 50}
+    expect:
+      rows:
+        - {project_key: DDC-A, total_budget: 100, schedule_count: 2, published_rows: 2}
+        - {project_key: DDC-B, total_budget: 50, schedule_count: 0, published_rows: 1}
+  - name: the_report_settles_two_budgets
+    description: A month listed with 10 and 30 takes the 30 that its report shows.
+    model: int_budget_points
+    given:
+      - input: ref('stg_budget_history')
+        rows:
+          - {project_key: DDC-A, month_id: '202305', total_budget: 10}
+          - {project_key: DDC-A, month_id: '202305', total_budget: 30}
+          - {project_key: DDC-A, month_id: '202301', total_budget: 5}
+      - input: ref('int_project_reports')
+        rows:
+          - {project_key: DDC-A, report_id: '202305', total_budget: 30}
+    expect:
+      rows:
+        - {project_key: DDC-A, month_id: '202305', total_budget: 30}
+        - {project_key: DDC-A, month_id: '202301', total_budget: 5}

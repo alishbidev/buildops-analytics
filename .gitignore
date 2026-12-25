@@ -1,0 +1,42 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets and credentials (never commit)
+.env
+.env.*
+*.pem
+*.p8
+*.key
+profiles.yml
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+crash.log
+
+# dbt build output
+dbt/target/
+dbt/logs/
+dbt/dbt_packages/
+
+# OS and editor clutter
+Thumbs.db
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+
+# Downloaded data and local databases
+data/
+*.duckdb
+*.duckdb.wal
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dbt/.user.yml
+
+# This profile holds only settings and environment variable names, no secrets
+!dbt/profiles.yml

@@ -1,0 +1,22 @@
+{
+  "day": "2026-12-24",
+  "source": "sample of real rows",
+  "tables": {
+    "project_reports": {
+      "rows": 703,
+      "sha256": "ca08e49cc4b231420f6d5f5100ae22dcd405a2580eed51ce877e2a3252047049"
+    },
+    "schedule_history": {
+      "rows": 369,
+      "sha256": "71e2b97871e654ac64764ff39948cf097114dc714485e2291d7198f8a7d838b2"
+    },
+    "budget_by_year": {
+      "rows": 3709,
+      "sha256": "69c3b3ac476b7acfbc53f41d11d9dfa0afa2d4933f84ebc1bbd11c0c2257a0bf"
+    },
+    "budget_history": {
+      "rows": 529,
+      "sha256": "123b5a3b93071a3408c4c0bb2504c6ea8c354093834fb370fdb9b3ff3ebebd43"
+    }
+  }
+}

@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.ps1 text eol=crlf
+# The tests check fingerprints of these files, so Git must not touch them
+tests/fixtures/** -text

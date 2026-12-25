@@ -1,0 +1,73 @@
+version: 2
+
+sources:
+  - name: raw
+    description: The city's published tables, loaded as text and unchanged, one report at a time.
+    schema: raw
+    tables:
+      - name: project_reports
+        description: Budget and schedule of every project in every report. Repeats the budget for each schedule.
+        data_tests:
+          - dbt_utils.unique_combination_of_columns:
+              arguments:
+                combination_of_columns: [reporting_period, managing_agency, fms_id, pid]
+        columns:
+          - {name: fms_id, description: The city's project number., data_tests: [not_null]}
+          - {name: managing_agency, data_tests: [not_null]}
+      - name: budget_by_year
+        description: Planned budget per project and fiscal year, in every report.
+        data_tests:
+          - dbt_utils.unique_combination_of_columns:
+              arguments:
+                combination_of_columns: [reporting_period, managing_agency, fms_id, fiscal_year]
+      - name: schedule_history
+        description: Completion date of every schedule in every report.
+        data_tests:
+          - dbt_utils.unique_combination_of_columns:
+              arguments:
+                combination_of_columns: [reporting_period, managing_agency, pid]
+      - name: budget_history
+        description: Total budget per project and month since 2006. Leaves out most projects that have ended.
+      - name: loads
+        description: What was loaded, when, from which file, and its fingerprint.
+
+seeds:
+  - name: phases
+    description: Every phase the city uses, in nine groups.
+    columns:
+      - {name: phase, data_tests: [unique, not_null]}
+  - name: delay_reasons
+    description: The city's reasons for a new completion date, in short words.
+    columns:
+      - {name: published_reason, data_tests: [unique, not_null]}
+
+models:
+  - name: stg_project_reports
+    description: Typed and renamed project reports. One row per report, project and schedule.
+    columns:
+      - {name: report_date, description: First day of the report's month., data_tests: [not_null]}
+      - name: total_budget
+        description: The project's whole budget in dollars, repeated for each of its schedules. Don't add it up here.
+        data_tests: [not_null]
+      - name: phase
+        description: Phase in lower case, without brackets.
+        data_tests:
+          - relationships:
+              arguments: {to: ref('phases'), field: phase}
+              config: {severity: warn}
+  - name: stg_budget_by_year
+    description: Typed yearly budgets.
+    columns:
+      - {name: fiscal_year, data_tests: [not_null]}
+  - name: stg_schedule_history
+    description: Typed schedule history. Impossible dates are emptied and flagged.
+    columns:
+      - {name: is_impossible_date, description: The city published a date before 1990 or after 2100.}
+      - name: completion_date_type
+        data_tests:
+          - accepted_values:
+              arguments: {values: [Actual, Forecast]}
+  - name: stg_budget_history
+    description: Typed budget history, still with repeated months.
+    columns:
+      - {name: budget_month, data_tests: [not_null]}

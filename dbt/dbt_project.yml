@@ -1,0 +1,23 @@
+name: buildops
+version: "0.1.0"
+profile: buildops
+require-dbt-version: [">=1.12.0", "<1.13.0"]
+
+flags:
+  send_anonymous_usage_stats: false
+
+models:
+  buildops:
+    +persist_docs: {relation: true, columns: true}
+    staging: {+schema: staging, +materialized: view}
+    intermediate: {+schema: intermediate, +materialized: view}
+    marts: {+schema: marts, +materialized: table}
+
+seeds:
+  buildops:
+    +schema: staging
+    +column_types: {}
+
+snapshots:
+  buildops:
+    +schema: snapshots

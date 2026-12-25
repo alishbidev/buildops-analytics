@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 294" role="img" aria-label="26% of projects grew by more than 10%" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="820" height="294" rx="8" fill="#ffffff"/>
+<text x="24" y="38" font-size="20" font-weight="600" fill="#1f1f1d">26% of projects grew by more than 10%</text>
+<text x="24" y="62" font-size="14" fill="#5f5e58">7,543 projects, first against last budget in the reports</text>
+<text x="188" y="102" font-size="14" text-anchor="end" fill="#1f1f1d">Fell more than 10%</text>
+<rect x="200" y="84" width="80.5" height="26" rx="4" fill="#b9b8b0"/>
+<text x="290.5" y="102" font-size="14" fill="#1f1f1d">806 <tspan fill="#5f5e58">(11%)</tspan></text>
+<text x="188" y="140" font-size="14" text-anchor="end" fill="#1f1f1d">Within 10%</text>
+<rect x="200" y="122" width="480.0" height="26" rx="4" fill="#b9b8b0"/>
+<text x="690.0" y="140" font-size="14" fill="#1f1f1d">4,804 <tspan fill="#5f5e58">(64%)</tspan></text>
+<text x="188" y="178" font-size="14" text-anchor="end" fill="#1f1f1d">Grew 10% to 50%</text>
+<rect x="200" y="160" width="98.3" height="26" rx="4" fill="#2a78d6"/>
+<text x="308.3" y="178" font-size="14" fill="#1f1f1d">984 <tspan fill="#5f5e58">(13%)</tspan></text>
+<text x="188" y="216" font-size="14" text-anchor="end" fill="#1f1f1d">Grew 50% to 100%</text>
+<rect x="200" y="198" width="39.8" height="26" rx="4" fill="#2a78d6"/>
+<text x="249.8" y="216" font-size="14" fill="#1f1f1d">398 <tspan fill="#5f5e58">(5%)</tspan></text>
+<text x="188" y="254" font-size="14" text-anchor="end" fill="#1f1f1d">More than doubled</text>
+<rect x="200" y="236" width="55.1" height="26" rx="4" fill="#2a78d6"/>
+<text x="265.1" y="254" font-size="14" fill="#1f1f1d">551 <tspan fill="#5f5e58">(7%)</tspan></text>
+</svg>

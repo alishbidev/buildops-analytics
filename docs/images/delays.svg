@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 294" role="img" aria-label="65% of schedules moved more than 30 days later" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="820" height="294" rx="8" fill="#ffffff"/>
+<text x="24" y="38" font-size="20" font-weight="600" fill="#1f1f1d">65% of schedules moved more than 30 days later</text>
+<text x="24" y="62" font-size="14" fill="#5f5e58">2,321 schedules, first against last completion date in the reports</text>
+<text x="188" y="102" font-size="14" text-anchor="end" fill="#1f1f1d">Over 30 days earlier</text>
+<rect x="200" y="84" width="293.6" height="26" rx="4" fill="#b9b8b0"/>
+<text x="503.6" y="102" font-size="14" fill="#1f1f1d">367 <tspan fill="#5f5e58">(16%)</tspan></text>
+<text x="188" y="140" font-size="14" text-anchor="end" fill="#1f1f1d">Within 30 days</text>
+<rect x="200" y="122" width="360.8" height="26" rx="4" fill="#b9b8b0"/>
+<text x="570.8" y="140" font-size="14" fill="#1f1f1d">451 <tspan fill="#5f5e58">(19%)</tspan></text>
+<text x="188" y="178" font-size="14" text-anchor="end" fill="#1f1f1d">31 days to 1 year later</text>
+<rect x="200" y="160" width="480.0" height="26" rx="4" fill="#2a78d6"/>
+<text x="690.0" y="178" font-size="14" fill="#1f1f1d">600 <tspan fill="#5f5e58">(26%)</tspan></text>
+<text x="188" y="216" font-size="14" text-anchor="end" fill="#1f1f1d">1 to 2 years later</text>
+<rect x="200" y="198" width="333.6" height="26" rx="4" fill="#2a78d6"/>
+<text x="543.6" y="216" font-size="14" fill="#1f1f1d">417 <tspan fill="#5f5e58">(18%)</tspan></text>
+<text x="188" y="254" font-size="14" text-anchor="end" fill="#1f1f1d">Over 2 years later</text>
+<rect x="200" y="236" width="388.8" height="26" rx="4" fill="#2a78d6"/>
+<text x="598.8" y="254" font-size="14" fill="#1f1f1d">486 <tspan fill="#5f5e58">(21%)</tspan></text>
+</svg>

@@ -1,0 +1,370 @@
+reporting_period,managing_agency,pid,agency_project_name,current_phase,completion_date,completion_date_type,variance_day,reason_for_forecast_completion_change,data_date
+202309,DCAS,4465,queens special victimsdivision relocation,Design,2025-10-01T00:00:00.000,Forecast,,,2024-01-04T00:00:00.000
+202401,DCAS,4465,queens special victimsdivision relocation,Design,2025-10-01T00:00:00.000,Forecast,0,,2024-05-02T00:00:00.000
+202405,DCAS,4465,queens special victimsdivision relocation,Design,2025-10-01T00:00:00.000,Forecast,0,,2024-07-11T00:00:00.000
+202409,DCAS,4465,queens special victimsdivision relocation,Construction Procurement,2025-10-01T00:00:00.000,Forecast,0,,2024-11-01T00:00:00.000
+202501,DCAS,4465,queens special victimsdivision relocation,Construction Procurement,2025-10-01T00:00:00.000,Forecast,0,,2025-03-04T00:00:00.000
+202505,DCAS,4465,queens special victimsdivision relocation,Construction Procurement,2026-06-30T00:00:00.000,Forecast,272,,2025-06-18T00:00:00.000
+202509,DCAS,4465,queens special victimsdivision relocation,Construction,2026-02-28T00:00:00.000,Forecast,-122,,2025-11-17T00:00:00.000
+202601,DCAS,4465,queens special victimsdivision relocation,Construction,2026-08-01T00:00:00.000,Forecast,154,,2026-04-15T00:00:00.000
+202605,DCAS,4465,queens special victimsdivision relocation,Construction,2026-08-30T00:00:00.000,Forecast,29,,2026-05-28T00:00:00.000
+202609,DCAS,4465,queens special victimsdivision relocation,Construction,2027-01-30T00:00:00.000,Forecast,153,,2026-12-07T00:00:00.000
+202305,DDC,3879,Dismantal of Brooklyn Detention Facility,Construction,2023-12-15T00:00:00.000,Forecast,,,2023-09-01T00:00:00.000
+202309,DDC,3879,Dismantal of Brooklyn Detention Facility,Construction,2024-02-29T00:00:00.000,Forecast,76,,2024-02-16T00:00:00.000
+202401,DDC,3879,Dismantal of Brooklyn Detention Facility,Construction,2024-02-29T00:00:00.000,Forecast,0,,2024-02-16T00:00:00.000
+202405,DDC,3879,Dismantal of Brooklyn Detention Facility,Construction,2024-04-19T00:00:00.000,Actual,50,,2024-07-18T00:00:00.000
+202305,DDC,3880,BBJ Construction of New Brooklyn Detention Facility,Design,,Forecast,,,2023-09-01T00:00:00.000
+202309,DDC,3880,BBJ Construction of New Brooklyn Detention Facility,Design,,Forecast,,,2024-02-16T00:00:00.000
+202401,DDC,3880,BBJ Construction of New Brooklyn Detention Facility,Design,,Forecast,,,2024-02-16T00:00:00.000
+202405,DDC,3880,BBJ Construction of New Brooklyn Detention Facility,Construction,,Forecast,,,2024-07-18T00:00:00.000
+202409,DDC,3880,BBJ Construction of New Brooklyn Detention Facility,Construction,,Forecast,,,2024-11-07T00:00:00.000
+202501,DDC,3880,BBJ Construction of New Brooklyn Detention Facility,Construction,,Forecast,,,2025-02-26T00:00:00.000
+202505,DDC,3880,BBJ Construction of New Brooklyn Detention Facility,Construction,,Forecast,,,2025-02-26T00:00:00.000
+202509,DDC,3880,BBJ Construction of New Brooklyn Detention Facility,Construction,,Forecast,,,2025-10-23T00:00:00.000
+202601,DDC,3880,BBJ Construction of New Brooklyn Detention Facility,Construction,,Forecast,,,2026-03-16T00:00:00.000
+202605,DDC,3880,BBJ Construction of New Brooklyn Detention Facility,Construction,,Forecast,,,2026-06-23T00:00:00.000
+202609,DDC,3880,BBJ Construction of New Brooklyn Detention Facility,Construction,,Forecast,,,2026-11-03T00:00:00.000
+202305,DDC,3885,Renovation of Rose M. Singer Center (RMSC)  at Rikers Island,Close-out,2023-06-30T00:00:00.000,Actual,,,2023-09-01T00:00:00.000
+202305,DDC,3886,Renovation of Robert N. Davoren Complex (RNDC)  at Rikers Island,Close-out,2023-06-30T00:00:00.000,Actual,,,2023-09-01T00:00:00.000
+202305,DDC,3888,Renovation of Various Complexes at Rikers Island,Construction,2024-07-17T00:00:00.000,Forecast,,,2023-09-01T00:00:00.000
+202309,DDC,3888,Renovation of Various Complexes at Rikers Island,Construction,2024-07-17T00:00:00.000,Forecast,0,,2024-01-04T00:00:00.000
+202401,DDC,3888,Renovation of Various Complexes at Rikers Island,Construction,2024-07-17T00:00:00.000,Forecast,0,,2024-01-04T00:00:00.000
+202405,DDC,3888,Renovation of Various Complexes at Rikers Island,Construction,2023-12-28T00:00:00.000,Actual,-202,,2024-07-18T00:00:00.000
+202305,DDC,3895,Façade Stabilization,Construction,2024-08-30T00:00:00.000,Forecast,,,2023-09-01T00:00:00.000
+202309,DDC,3895,Façade Stabilization,Construction,2024-08-30T00:00:00.000,Forecast,0,,2023-09-01T00:00:00.000
+202401,DDC,3895,Façade Stabilization,Construction,2024-08-30T00:00:00.000,Forecast,0,,2023-09-01T00:00:00.000
+202405,DDC,3895,Façade Stabilization,Construction,2024-08-30T00:00:00.000,Forecast,0,,2024-07-18T00:00:00.000
+202409,DDC,3895,Façade Stabilization,Construction,2024-08-30T00:00:00.000,Forecast,0,,2024-07-18T00:00:00.000
+202305,DDC,3936,80 Centre St. - Landscape,Design,2025-06-30T00:00:00.000,Forecast,,,2023-09-01T00:00:00.000
+202309,DDC,3936,80 Centre St. - Landscape,Construction Procurement,2025-01-13T00:00:00.000,Forecast,-168,,2024-02-16T00:00:00.000
+202401,DDC,3936,80 Centre St. - Landscape,Construction Procurement,2025-01-13T00:00:00.000,Forecast,0,,2024-02-16T00:00:00.000
+202405,DDC,3936,80 Centre St. - Landscape,Design,2025-01-13T00:00:00.000,Forecast,0,,2024-07-18T00:00:00.000
+202409,DDC,3936,80 Centre St. - Landscape,Design,2025-01-13T00:00:00.000,Forecast,0,,2024-07-18T00:00:00.000
+202305,DDC,4047,Coastal Resiliency Area 1 - East 23rd St. to Montg,Construction Procurement,2026-08-12T00:00:00.000,Forecast,,,2023-09-01T00:00:00.000
+202309,DDC,4047,Coastal Resiliency Area 1 - East 23rd St. to Montg,Construction Procurement,2026-08-12T00:00:00.000,Forecast,0,,2024-02-16T00:00:00.000
+202401,DDC,4047,Coastal Resiliency Area 1 - East 23rd St. to Montg,Construction Procurement,2026-08-12T00:00:00.000,Forecast,0,,2024-02-16T00:00:00.000
+202405,DDC,4047,Coastal Resiliency Area 1 - East 23rd St. to Montg,Construction Procurement,2026-08-12T00:00:00.000,Forecast,0,,2024-07-18T00:00:00.000
+202409,DDC,4047,Coastal Resiliency Area 1 - East 23rd St. to Montg,Construction Procurement,2026-08-12T00:00:00.000,Forecast,0,,2024-11-07T00:00:00.000
+202501,DDC,4047,Coastal Resiliency Area 1 - East 23rd St. to Montg,Construction Procurement,2026-08-12T00:00:00.000,Forecast,0,,2025-02-26T00:00:00.000
+202505,DDC,4047,Coastal Resiliency Area 1 - East 23rd St. to Montg,Construction Procurement,2026-08-12T00:00:00.000,Forecast,0,,2025-05-30T00:00:00.000
+202509,DDC,4047,Coastal Resiliency Area 1 - East 23rd St. to Montg,Construction Procurement,2026-08-12T00:00:00.000,Forecast,0,,2025-10-23T00:00:00.000
+202601,DDC,4047,Coastal Resiliency Area 1 - East 23rd St. to Montg,Construction Procurement,2026-08-12T00:00:00.000,Forecast,0,,2026-03-16T00:00:00.000
+202605,DDC,4047,Coastal Resiliency Area 1 - East 23rd St. to Montg,Construction Procurement,2026-08-12T00:00:00.000,Forecast,0,,2026-06-23T00:00:00.000
+202609,DDC,4047,Coastal Resiliency Area 1 - East 23rd St. to Montg,Construction,2027-11-25T00:00:00.000,Forecast,470,,2026-11-03T00:00:00.000
+202305,DDC,4048,Coastal Resiliency Area 1 - East 23rd St. to Montg,Construction,2026-08-15T00:00:00.000,Forecast,,,2023-09-01T00:00:00.000
+202309,DDC,4048,Coastal Resiliency Area 1 - East 23rd St. to Montg,Construction,2026-08-15T00:00:00.000,Forecast,0,,2024-02-16T00:00:00.000
+202401,DDC,4048,Coastal Resiliency Area 1 - East 23rd St. to Montg,Construction,2026-08-15T00:00:00.000,Forecast,0,,2024-02-16T00:00:00.000
+202405,DDC,4048,Coastal Resiliency Area 1 - East 23rd St. to Montg,Construction,2026-08-15T00:00:00.000,Forecast,0,,2024-07-18T00:00:00.000
+202409,DDC,4048,Coastal Resiliency Area 1 - East 23rd St. to Montg,Construction,2026-08-15T00:00:00.000,Forecast,0,,2024-11-07T00:00:00.000
+202501,DDC,4048,Coastal Resiliency Area 1 - East 23rd St. to Montg,Construction,2026-08-15T00:00:00.000,Forecast,0,,2025-02-26T00:00:00.000
+202505,DDC,4048,Coastal Resiliency Area 1 - East 23rd St. to Montg,Construction,2026-08-15T00:00:00.000,Forecast,0,,2025-05-30T00:00:00.000
+202509,DDC,4048,Coastal Resiliency Area 1 - East 23rd St. to Montg,Construction,2026-08-15T00:00:00.000,Forecast,0,,2025-10-23T00:00:00.000
+202601,DDC,4048,Coastal Resiliency Area 1 - East 23rd St. to Montg,Construction,2026-08-15T00:00:00.000,Forecast,0,,2026-03-16T00:00:00.000
+202605,DDC,4048,Coastal Resiliency Area 1 - East 23rd St. to Montg,Construction,2026-08-15T00:00:00.000,Forecast,0,,2026-06-23T00:00:00.000
+202609,DDC,4048,Coastal Resiliency Area 1 - East 23rd St. to Montg,Construction,2027-11-25T00:00:00.000,Forecast,467,,2026-11-03T00:00:00.000
+202305,DDC,4065,PAMOJA HOUSE - FACADE REHABILITATION/RESTORATION,Design,2027-02-26T00:00:00.000,Forecast,,,2023-09-01T00:00:00.000
+202309,DDC,4065,PAMOJA HOUSE - FACADE REHABILITATION/RESTORATION,Design,2027-02-26T00:00:00.000,Forecast,0,,2024-02-16T00:00:00.000
+202401,DDC,4065,PAMOJA HOUSE - FACADE REHABILITATION/RESTORATION,Design,2027-02-26T00:00:00.000,Forecast,0,,2024-02-16T00:00:00.000
+202405,DDC,4065,PAMOJA HOUSE - FACADE REHABILITATION/RESTORATION,Design,2028-01-05T00:00:00.000,Forecast,313,PROJECT DELAYED DUE TO CHANGES IN SCOPE/DESIGN,2024-07-18T00:00:00.000
+202409,DDC,4065,PAMOJA HOUSE - FACADE REHABILITATION/RESTORATION,Design,2028-01-05T00:00:00.000,Forecast,0,,2024-11-07T00:00:00.000
+202501,DDC,4065,PAMOJA HOUSE - FACADE REHABILITATION/RESTORATION,Design,2028-01-05T00:00:00.000,Forecast,0,,2025-02-26T00:00:00.000
+202505,DDC,4065,PAMOJA HOUSE - FACADE REHABILITATION/RESTORATION,Design,2028-01-05T00:00:00.000,Forecast,0,,2025-05-30T00:00:00.000
+202509,DDC,4065,PAMOJA HOUSE - FACADE REHABILITATION/RESTORATION,Design,2028-01-05T00:00:00.000,Forecast,0,,2025-10-23T00:00:00.000
+202601,DDC,4065,PAMOJA HOUSE - FACADE REHABILITATION/RESTORATION,Construction Procurement,2028-09-03T00:00:00.000,Forecast,242,,2026-03-16T00:00:00.000
+202605,DDC,4065,PAMOJA HOUSE - FACADE REHABILITATION/RESTORATION,Construction Procurement,2028-09-03T00:00:00.000,Forecast,0,,2026-06-23T00:00:00.000
+202609,DDC,4065,PAMOJA HOUSE - FACADE REHABILITATION/RESTORATION,Construction Procurement,2028-11-05T00:00:00.000,Forecast,63,,2026-11-03T00:00:00.000
+202305,DDC,4091,Renovation of Anna M. Kross Center (AMKC)  at Rikers Island,Close-out,2023-06-30T00:00:00.000,Actual,,,2023-09-01T00:00:00.000
+202305,DDC,4168,Schwartz Assessment – Fire Alarm Replacement,Design,2025-12-02T00:00:00.000,Forecast,,,2023-09-01T00:00:00.000
+202309,DDC,4168,Schwartz Assessment – Fire Alarm Replacement,Construction Procurement,2025-12-02T00:00:00.000,Forecast,0,,2024-02-16T00:00:00.000
+202401,DDC,4168,Schwartz Assessment – Fire Alarm Replacement,Construction Procurement,2025-12-02T00:00:00.000,Forecast,0,,2024-02-16T00:00:00.000
+202405,DDC,4168,Schwartz Assessment – Fire Alarm Replacement,Construction Procurement,2025-12-01T00:00:00.000,Forecast,-1,,2024-07-18T00:00:00.000
+202409,DDC,4168,Schwartz Assessment – Fire Alarm Replacement,Construction Procurement,2025-12-01T00:00:00.000,Forecast,0,,2024-11-07T00:00:00.000
+202501,DDC,4168,Schwartz Assessment – Fire Alarm Replacement,Construction,2025-12-01T00:00:00.000,Forecast,0,,2025-02-26T00:00:00.000
+202505,DDC,4168,Schwartz Assessment – Fire Alarm Replacement,Construction,2025-12-01T00:00:00.000,Forecast,0,,2025-05-30T00:00:00.000
+202509,DDC,4168,Schwartz Assessment – Fire Alarm Replacement,Construction,2025-12-01T00:00:00.000,Forecast,0,,2025-10-23T00:00:00.000
+202601,DDC,4168,Schwartz Assessment – Fire Alarm Replacement,Construction,2026-02-27T00:00:00.000,Forecast,88,PROJECT DELAYED PENDING RESOLUTION OF LEGAL ISSUES,2026-03-16T00:00:00.000
+202605,DDC,4168,Schwartz Assessment – Fire Alarm Replacement,Construction,2026-08-23T00:00:00.000,Forecast,177,PROJECT DELAYED PENDING APPROVAL OF NECESSARY PERMITS,2026-06-23T00:00:00.000
+202609,DDC,4168,Schwartz Assessment – Fire Alarm Replacement,Construction,2026-12-31T00:00:00.000,Forecast,130,,2026-11-03T00:00:00.000
+202305,DDC,4278,80 CENTRE ST. - SIDEWALK REHABILITATION,Construction Procurement,2024-12-06T00:00:00.000,Forecast,,,2023-09-01T00:00:00.000
+202309,DDC,4278,80 CENTRE ST. - SIDEWALK REHABILITATION,Construction Procurement,2025-01-24T00:00:00.000,Forecast,49,,2024-02-16T00:00:00.000
+202401,DDC,4278,80 CENTRE ST. - SIDEWALK REHABILITATION,Construction Procurement,2025-01-24T00:00:00.000,Forecast,0,,2024-02-16T00:00:00.000
+202405,DDC,4278,80 CENTRE ST. - SIDEWALK REHABILITATION,Construction Procurement,2025-04-21T00:00:00.000,Forecast,87,PROJECT DELAYED PENDING APPROVAL OF NECESSARY PERMITS,2024-07-18T00:00:00.000
+202409,DDC,4278,80 CENTRE ST. - SIDEWALK REHABILITATION,Construction,2025-04-21T00:00:00.000,Forecast,0,,2024-11-07T00:00:00.000
+202501,DDC,4278,80 CENTRE ST. - SIDEWALK REHABILITATION,Construction,2025-05-03T00:00:00.000,Forecast,12,PROJECT DELAYED PENDING APPROVAL OF NECESSARY PERMITS,2025-02-26T00:00:00.000
+202505,DDC,4278,80 CENTRE ST. - SIDEWALK REHABILITATION,Construction,2025-09-10T00:00:00.000,Forecast,130,,2025-05-30T00:00:00.000
+202509,DDC,4278,80 CENTRE ST. - SIDEWALK REHABILITATION,Construction,2026-06-30T00:00:00.000,Forecast,293,,2025-10-23T00:00:00.000
+202601,DDC,4278,80 CENTRE ST. - SIDEWALK REHABILITATION,Construction,2026-06-30T00:00:00.000,Forecast,0,,2026-03-16T00:00:00.000
+202605,DDC,4278,80 CENTRE ST. - SIDEWALK REHABILITATION,Construction,2026-09-30T00:00:00.000,Forecast,92,PROJECT DELAYED DUE TO UNFORESEEN SITE/FIELD CONDITION,2026-06-23T00:00:00.000
+202609,DDC,4278,80 CENTRE ST. - SIDEWALK REHABILITATION,Construction,2026-12-31T00:00:00.000,Forecast,92,,2026-11-03T00:00:00.000
+202305,DDC,4289,"SUTTER AVE, ETC - PHASE V (B3)",Construction Procurement,2031-03-17T00:00:00.000,Forecast,,,2023-09-01T00:00:00.000
+202309,DDC,4289,"SUTTER AVE, ETC - PHASE V (B3)",Construction Procurement,2031-03-17T00:00:00.000,Forecast,0,,2024-02-16T00:00:00.000
+202401,DDC,4289,"SUTTER AVE, ETC - PHASE V (B3)",Construction Procurement,2031-03-17T00:00:00.000,Forecast,0,,2024-02-16T00:00:00.000
+202405,DDC,4289,"SUTTER AVE, ETC - PHASE V (B3)",Construction Procurement,2031-03-17T00:00:00.000,Forecast,0,,2024-07-18T00:00:00.000
+202409,DDC,4289,"SUTTER AVE, ETC - PHASE V (B3)",Construction Procurement,2031-03-17T00:00:00.000,Forecast,0,,2024-07-18T00:00:00.000
+202501,DDC,4289,"SUTTER AVE, ETC - PHASE V (B3)",Construction Procurement,2031-03-17T00:00:00.000,Forecast,0,,2025-03-03T00:00:00.000
+202505,DDC,4289,"SUTTER AVE, ETC - PHASE V (B3)",Construction Procurement,2031-03-17T00:00:00.000,Forecast,0,,2025-03-03T00:00:00.000
+202509,DDC,4289,"SUTTER AVE, ETC - PHASE V (B3)",Construction Procurement,2031-03-17T00:00:00.000,Forecast,0,,
+202601,DDC,4289,"SUTTER AVE, ETC - PHASE V (B3)",Construction Procurement,2031-03-17T00:00:00.000,Forecast,0,,2026-03-20T00:00:00.000
+202605,DDC,4289,"SUTTER AVE, ETC - PHASE V (B3)",Construction Procurement,2031-03-17T00:00:00.000,Forecast,0,,2026-03-20T00:00:00.000
+202609,DDC,4289,"SUTTER AVE, ETC - PHASE V (B3)",Construction Procurement,2031-03-17T00:00:00.000,Forecast,0,,2026-03-20T00:00:00.000
+202305,DDC,4290,AMBOY ROAD IMPROVEMENTS AT ELTINGVILLE CORRIDOR,Design,2026-09-19T00:00:00.000,Forecast,,,2023-09-01T00:00:00.000
+202309,DDC,4290,AMBOY ROAD IMPROVEMENTS AT ELTINGVILLE CORRIDOR,Design,2026-09-19T00:00:00.000,Forecast,0,,2024-02-16T00:00:00.000
+202401,DDC,4290,AMBOY ROAD IMPROVEMENTS AT ELTINGVILLE CORRIDOR,Design,2026-09-19T00:00:00.000,Forecast,0,,2024-02-16T00:00:00.000
+202405,DDC,4290,AMBOY ROAD IMPROVEMENTS AT ELTINGVILLE CORRIDOR,Design,2027-05-06T00:00:00.000,Forecast,229,PROJECT DELAYED DUE TO CHANGES IN SCOPE/DESIGN,2024-07-18T00:00:00.000
+202409,DDC,4290,AMBOY ROAD IMPROVEMENTS AT ELTINGVILLE CORRIDOR,Design,2027-09-30T00:00:00.000,Forecast,147,PROJECT DELAYED DUE TO SCHEDULING OF UTILITY WORK,2024-11-07T00:00:00.000
+202501,DDC,4290,AMBOY ROAD IMPROVEMENTS AT ELTINGVILLE CORRIDOR,Design,2028-08-30T00:00:00.000,Forecast,335,PROJECT DELAYED DUE TO CHANGES IN SCOPE/DESIGN,2025-02-26T00:00:00.000
+202505,DDC,4290,AMBOY ROAD IMPROVEMENTS AT ELTINGVILLE CORRIDOR,Design,2028-08-30T00:00:00.000,Forecast,0,,2025-05-30T00:00:00.000
+202509,DDC,4290,AMBOY ROAD IMPROVEMENTS AT ELTINGVILLE CORRIDOR,Design,2029-03-30T00:00:00.000,Forecast,212,,2025-10-23T00:00:00.000
+202601,DDC,4290,AMBOY ROAD IMPROVEMENTS AT ELTINGVILLE CORRIDOR,Design,2029-03-30T00:00:00.000,Forecast,0,,2026-03-16T00:00:00.000
+202605,DDC,4290,AMBOY ROAD IMPROVEMENTS AT ELTINGVILLE CORRIDOR,Design,2029-11-30T00:00:00.000,Forecast,245,PROJECT DELAYED DUE TO BUDGETARY CONSTRAINTS,2026-06-23T00:00:00.000
+202609,DDC,4290,AMBOY ROAD IMPROVEMENTS AT ELTINGVILLE CORRIDOR,Design,2030-09-30T00:00:00.000,Forecast,304,,2026-11-03T00:00:00.000
+202305,DEP,547,508C - City Tunnel No. 3 Connection to Brooklyn Shaft Chamber,Pre-Design,,Forecast,,,2023-07-07T00:00:00.000
+202309,DEP,547,508C - City Tunnel No. 3 Connection to Brooklyn Shaft Chamber,Design,,Forecast,,,2024-02-06T00:00:00.000
+202401,DEP,547,508C - City Tunnel No. 3 Connection to Brooklyn Shaft Chamber,Design,,Forecast,,,2024-05-08T00:00:00.000
+202405,DEP,547,508C - City Tunnel No. 3 Connection to Brooklyn Shaft Chamber,Design,,Forecast,,,2024-07-23T00:00:00.000
+202409,DEP,547,508C - City Tunnel No. 3 Connection to Brooklyn Shaft Chamber,Design,,Forecast,,,2024-11-14T00:00:00.000
+202501,DEP,547,508C - City Tunnel No. 3 Connection to Brooklyn Shaft Chamber,Design,,Forecast,,,2025-03-07T00:00:00.000
+202505,DEP,547,508C - City Tunnel No. 3 Connection to Brooklyn Shaft Chamber,Pre-Design,,Forecast,,,2025-06-20T00:00:00.000
+202509,DEP,547,508C - City Tunnel No. 3 Connection to Brooklyn Shaft Chamber,Pre-Design,,Forecast,,,2025-11-05T00:00:00.000
+202601,DEP,547,508C - City Tunnel No. 3 Connection to Brooklyn Shaft Chamber,Pre-Design,,Forecast,,,2026-04-23T00:00:00.000
+202605,DEP,547,508C - City Tunnel No. 3 Connection to Brooklyn Shaft Chamber,Pre-Design,,Forecast,,,2026-06-26T00:00:00.000
+202609,DEP,547,508C - City Tunnel No. 3 Connection to Brooklyn Shaft Chamber,Pre-Design,,Forecast,,,2026-12-02T00:00:00.000
+202305,DEP,548,"C547A - City Tunnel No.3, Stage 2 in Queens and Brooklyn, Construction of Shaft 17B and 18B",Construction,2027-01-24T07:00:00.000,Forecast,,,2023-07-07T00:00:00.000
+202309,DEP,548,"C547A - City Tunnel No.3, Stage 2 in Queens and Brooklyn, Construction of Shaft 17B and 18B",Construction,2027-05-09T07:00:00.000,Forecast,105,,2024-02-06T00:00:00.000
+202401,DEP,548,"C547A - City Tunnel No.3, Stage 2 in Queens and Brooklyn, Construction of Shaft 17B and 18B",Construction,2027-05-09T00:00:00.000,Forecast,0,,2024-05-08T00:00:00.000
+202405,DEP,548,"C547A - City Tunnel No.3, Stage 2 in Queens and Brooklyn, Construction of Shaft 17B and 18B",Construction,2027-05-09T00:00:00.000,Forecast,0,,2024-07-23T00:00:00.000
+202409,DEP,548,"C547A - City Tunnel No.3, Stage 2 in Queens and Brooklyn, Construction of Shaft 17B and 18B",Construction,2027-10-21T00:00:00.000,Forecast,165,,2024-11-14T00:00:00.000
+202501,DEP,548,"C547A - City Tunnel No.3, Stage 2 in Queens and Brooklyn, Construction of Shaft 17B and 18B",Construction,2028-01-23T00:00:00.000,Forecast,94,PROJECT DELAYED DUE TO UNFORESEEN SITE/FIELD CONDITION,2025-03-07T00:00:00.000
+202505,DEP,548,"C547A - City Tunnel No.3, Stage 2 in Queens and Brooklyn, Construction of Shaft 17B and 18B",Construction,2028-04-22T00:00:00.000,Forecast,90,PROJECT DELAYED DUE TO CHANGES IN SCOPE/DESIGN,2025-06-20T00:00:00.000
+202509,DEP,548,"C547A - City Tunnel No.3, Stage 2 in Queens and Brooklyn, Construction of Shaft 17B and 18B",Construction,2028-04-22T00:00:00.000,Forecast,0,,2025-11-05T00:00:00.000
+202601,DEP,548,"C547A - City Tunnel No.3, Stage 2 in Queens and Brooklyn, Construction of Shaft 17B and 18B",Construction,2028-04-22T00:00:00.000,Forecast,0,,2026-04-23T00:00:00.000
+202605,DEP,548,"C547A - City Tunnel No.3, Stage 2 in Queens and Brooklyn, Construction of Shaft 17B and 18B",Construction,2028-04-22T00:00:00.000,Forecast,0,,2026-06-26T00:00:00.000
+202609,DEP,548,"C547A - City Tunnel No.3, Stage 2 in Queens and Brooklyn, Construction of Shaft 17B and 18B",Construction,2027-04-22T00:00:00.000,Forecast,-366,,2026-12-02T00:00:00.000
+202305,DEP,549,"C547B - Installation of Equipment and Appurtenances for Shaft 17B and 18B, City Tunnel No. 3, Stage 2 in Queens",Pre-Design,2032-07-27T08:00:00.000,Forecast,,,2023-07-07T00:00:00.000
+202309,DEP,549,"C547B - Installation of Equipment and Appurtenances for Shaft 17B and 18B, City Tunnel No. 3, Stage 2 in Queens",Design,2033-01-12T08:00:00.000,Forecast,169,,2024-02-06T00:00:00.000
+202401,DEP,549,"C547B - Installation of Equipment and Appurtenances for Shaft 17B and 18B, City Tunnel No. 3, Stage 2 in Queens",Design,2033-01-12T00:00:00.000,Forecast,0,,2024-05-08T00:00:00.000
+202405,DEP,549,"C547B - Installation of Equipment and Appurtenances for Shaft 17B and 18B, City Tunnel No. 3, Stage 2 in Queens",Design,2033-01-12T00:00:00.000,Forecast,0,,2024-07-23T00:00:00.000
+202409,DEP,549,"C547B - Installation of Equipment and Appurtenances for Shaft 17B and 18B, City Tunnel No. 3, Stage 2 in Queens",Design,2033-03-01T00:00:00.000,Forecast,48,,2024-11-14T00:00:00.000
+202501,DEP,549,"C547B - Installation of Equipment and Appurtenances for Shaft 17B and 18B, City Tunnel No. 3, Stage 2 in Queens",Design,2033-07-22T00:00:00.000,Forecast,143,PROJECT DELAYED DUE TO CHANGES IN SCOPE/DESIGN,2025-03-07T00:00:00.000
+202505,DEP,549,"C547B - Installation of Equipment and Appurtenances for Shaft 17B and 18B, City Tunnel No. 3, Stage 2 in Queens",Design,2033-08-26T00:00:00.000,Forecast,35,PROJECT DELAYED DUE TO CHANGES IN SCOPE/DESIGN,2025-06-20T00:00:00.000
+202509,DEP,549,"C547B - Installation of Equipment and Appurtenances for Shaft 17B and 18B, City Tunnel No. 3, Stage 2 in Queens",Design,2033-01-27T00:00:00.000,Forecast,-211,,2025-11-05T00:00:00.000
+202601,DEP,549,"C547B - Installation of Equipment and Appurtenances for Shaft 17B and 18B, City Tunnel No. 3, Stage 2 in Queens",Design,2033-11-07T00:00:00.000,Forecast,284,PROJECT DELAYED DUE TO CHANGES IN SCOPE/DESIGN,2026-04-23T00:00:00.000
+202605,DEP,549,"C547B - Installation of Equipment and Appurtenances for Shaft 17B and 18B, City Tunnel No. 3, Stage 2 in Queens",Construction Procurement,2033-11-19T00:00:00.000,Forecast,12,PROJECT DELAYED DUE TO CHANGES IN SCOPE/DESIGN,2026-06-26T00:00:00.000
+202609,DEP,549,"C547B - Installation of Equipment and Appurtenances for Shaft 17B and 18B, City Tunnel No. 3, Stage 2 in Queens",Construction Procurement,2034-02-13T00:00:00.000,Forecast,86,PROJECT DELAYED DUE TO CHANGES IN SCOPE/DESIGN,2026-12-02T00:00:00.000
+202305,DEP,558,"CAT-213BWS - Reconstruction of the Dividing Weir Bridge, Dividing Weir, & Ashokan Spillway",Pre-Design,2031-06-09T09:00:00.000,Forecast,,,2023-07-07T00:00:00.000
+202309,DEP,558,"CAT-213BWS - Reconstruction of the Dividing Weir Bridge, Dividing Weir, & Ashokan Spillway",Design,2031-06-09T00:00:00.000,Forecast,0,,2024-02-06T00:00:00.000
+202401,DEP,558,"CAT-213BWS - Reconstruction of the Dividing Weir Bridge, Dividing Weir, & Ashokan Spillway",Design,2031-06-09T00:00:00.000,Forecast,0,,2024-02-06T00:00:00.000
+202405,DEP,558,"CAT-213BWS - Reconstruction of the Dividing Weir Bridge, Dividing Weir, & Ashokan Spillway",Design,2031-06-09T00:00:00.000,Forecast,0,,2024-07-23T00:00:00.000
+202409,DEP,558,"CAT-213BWS - Reconstruction of the Dividing Weir Bridge, Dividing Weir, & Ashokan Spillway",Design,2031-06-09T00:00:00.000,Forecast,0,,2024-11-14T00:00:00.000
+202501,DEP,558,"CAT-213BWS - Reconstruction of the Dividing Weir Bridge, Dividing Weir, & Ashokan Spillway",Design,2031-06-09T00:00:00.000,Forecast,0,,2025-03-07T00:00:00.000
+202505,DEP,558,"CAT-213BWS - Reconstruction of the Dividing Weir Bridge, Dividing Weir, & Ashokan Spillway",Pre-Design,,Forecast,,,2025-06-20T00:00:00.000
+202509,DEP,558,"CAT-213BWS - Reconstruction of the Dividing Weir Bridge, Dividing Weir, & Ashokan Spillway",Design,2034-09-28T00:00:00.000,Forecast,1207,,2025-11-05T00:00:00.000
+202601,DEP,558,"CAT-213BWS - Reconstruction of the Dividing Weir Bridge, Dividing Weir, & Ashokan Spillway",Design,2034-10-06T00:00:00.000,Forecast,8,PROJECT DELAYED DUE TO CHANGES IN SCOPE/DESIGN,2026-04-23T00:00:00.000
+202605,DEP,558,"CAT-213BWS - Reconstruction of the Dividing Weir Bridge, Dividing Weir, & Ashokan Spillway",Design,2034-10-06T00:00:00.000,Forecast,0,,2026-06-26T00:00:00.000
+202609,DEP,558,"CAT-213BWS - Reconstruction of the Dividing Weir Bridge, Dividing Weir, & Ashokan Spillway",Design,2034-10-06T00:00:00.000,Forecast,0,,2026-12-02T00:00:00.000
+202305,DEP,559,CAT-213OBD - Olive Bridge Dam & Ashokan Dikes,Pre-Design,2032-04-24T08:00:00.000,Forecast,,,2023-07-07T00:00:00.000
+202309,DEP,559,CAT-213OBD - Olive Bridge Dam & Ashokan Dikes,Pre-Design,2032-10-29T07:00:00.000,Forecast,188,,2024-02-06T00:00:00.000
+202401,DEP,559,CAT-213OBD - Olive Bridge Dam & Ashokan Dikes,Pre-Design,2032-10-29T07:00:00.000,Forecast,0,,2024-02-06T00:00:00.000
+202405,DEP,559,CAT-213OBD - Olive Bridge Dam & Ashokan Dikes,Pre-Design,2032-12-27T00:00:00.000,Forecast,59,,2024-07-23T00:00:00.000
+202409,DEP,559,CAT-213OBD - Olive Bridge Dam & Ashokan Dikes,Design,2033-03-27T00:00:00.000,Forecast,90,PROJECT DELAYED DUE TO UNFORESEEN SITE/FIELD CONDITION,2024-11-14T00:00:00.000
+202501,DEP,559,CAT-213OBD - Olive Bridge Dam & Ashokan Dikes,Design,2033-03-27T00:00:00.000,Forecast,0,,2025-03-07T00:00:00.000
+202505,DEP,559,CAT-213OBD - Olive Bridge Dam & Ashokan Dikes,Design,2033-03-27T00:00:00.000,Forecast,0,,2025-06-20T00:00:00.000
+202509,DEP,559,CAT-213OBD - Olive Bridge Dam & Ashokan Dikes,Design,2033-03-27T00:00:00.000,Forecast,0,,2025-11-05T00:00:00.000
+202601,DEP,559,CAT-213OBD - Olive Bridge Dam & Ashokan Dikes,Design,2033-03-28T00:00:00.000,Forecast,1,PROJECT DELAYED DUE TO CHANGES IN SCOPE/DESIGN,2026-04-23T00:00:00.000
+202605,DEP,559,CAT-213OBD - Olive Bridge Dam & Ashokan Dikes,Design,2033-03-28T00:00:00.000,Forecast,0,,2026-06-26T00:00:00.000
+202609,DEP,559,CAT-213OBD - Olive Bridge Dam & Ashokan Dikes,Design,2032-12-17T00:00:00.000,Forecast,-101,,2026-12-02T00:00:00.000
+202305,DEP,560,CAT-213OS - Ashokan Reservoir Building,Design,2027-04-08T09:00:00.000,Forecast,,,2023-07-07T00:00:00.000
+202309,DEP,560,CAT-213OS - Ashokan Reservoir Building,Design,2027-11-22T09:00:00.000,Forecast,228,,2024-02-06T00:00:00.000
+202401,DEP,560,CAT-213OS - Ashokan Reservoir Building,Design,2027-10-26T00:00:00.000,Forecast,-27,,2024-05-08T00:00:00.000
+202405,DEP,560,CAT-213OS - Ashokan Reservoir Building,Design,2027-10-26T00:00:00.000,Forecast,0,,2024-07-23T00:00:00.000
+202409,DEP,560,CAT-213OS - Ashokan Reservoir Building,Design,2029-05-15T00:00:00.000,Forecast,567,PROJECT DELAYED DUE TO CHANGES IN SCOPE/DESIGN,2024-11-14T00:00:00.000
+202501,DEP,560,CAT-213OS - Ashokan Reservoir Building,Design,2028-10-31T00:00:00.000,Forecast,-196,,2025-03-07T00:00:00.000
+202505,DEP,560,CAT-213OS - Ashokan Reservoir Building,Design,2028-12-23T00:00:00.000,Forecast,53,PROJECT DELAYED DUE TO CHANGES IN SCOPE/DESIGN,2025-06-20T00:00:00.000
+202509,DEP,560,CAT-213OS - Ashokan Reservoir Building,Design,2030-04-08T00:00:00.000,Forecast,471,PROJECT DELAYED DUE TO CHANGES IN SCOPE/DESIGN,2025-11-05T00:00:00.000
+202601,DEP,560,CAT-213OS - Ashokan Reservoir Building,Design,,Forecast,,,2026-04-23T00:00:00.000
+202605,DEP,560,CAT-213OS - Ashokan Reservoir Building,Design,,Forecast,,,2026-06-26T00:00:00.000
+202609,DEP,560,CAT-213OS - Ashokan Reservoir Building,Design,,Forecast,,,2026-12-02T00:00:00.000
+202305,DEP,567,CAT-213F - Chemical Addition Facility at Pleasantville Alum Plant,Construction,2023-06-01T00:00:00.000,Actual,,,2023-07-07T00:00:00.000
+202305,DEP,568,HVR-210 - Hillview Reservoir Chemical Addition Facilities,Design,2029-10-18T16:00:00.000,Forecast,,,2023-07-07T00:00:00.000
+202309,DEP,568,HVR-210 - Hillview Reservoir Chemical Addition Facilities,Construction Procurement,2030-02-14T08:00:00.000,Forecast,119,,2024-02-06T00:00:00.000
+202401,DEP,568,HVR-210 - Hillview Reservoir Chemical Addition Facilities,Construction Procurement,2030-02-24T00:00:00.000,Forecast,10,,2024-05-08T00:00:00.000
+202405,DEP,568,HVR-210 - Hillview Reservoir Chemical Addition Facilities,Construction Procurement,2030-02-24T00:00:00.000,Forecast,0,,2024-07-23T00:00:00.000
+202409,DEP,568,HVR-210 - Hillview Reservoir Chemical Addition Facilities,Construction,2030-05-07T00:00:00.000,Forecast,72,PROJECT DELAYED DUE TO BUDGETARY CONSTRAINTS,2024-11-14T00:00:00.000
+202501,DEP,568,HVR-210 - Hillview Reservoir Chemical Addition Facilities,Construction,2030-05-07T00:00:00.000,Forecast,0,,2025-03-07T00:00:00.000
+202505,DEP,568,HVR-210 - Hillview Reservoir Chemical Addition Facilities,Construction,2030-05-07T00:00:00.000,Forecast,0,,2025-06-20T00:00:00.000
+202509,DEP,568,HVR-210 - Hillview Reservoir Chemical Addition Facilities,Construction,2030-05-07T00:00:00.000,Forecast,0,,2025-11-05T00:00:00.000
+202601,DEP,568,HVR-210 - Hillview Reservoir Chemical Addition Facilities,Construction,2030-05-07T00:00:00.000,Forecast,0,,2026-04-23T00:00:00.000
+202605,DEP,568,HVR-210 - Hillview Reservoir Chemical Addition Facilities,Construction,2030-05-07T00:00:00.000,Forecast,0,,2026-06-26T00:00:00.000
+202609,DEP,568,HVR-210 - Hillview Reservoir Chemical Addition Facilities,Construction,2030-05-07T00:00:00.000,Forecast,0,,2026-12-02T00:00:00.000
+202305,DEP,569,HVR-230 - Hillview Reservoir Flow Control Improvements,Design,2032-08-03T09:00:00.000,Forecast,,,2023-07-07T00:00:00.000
+202309,DEP,569,HVR-230 - Hillview Reservoir Flow Control Improvements,Design,2032-08-07T09:00:00.000,Forecast,4,,2024-02-06T00:00:00.000
+202401,DEP,569,HVR-230 - Hillview Reservoir Flow Control Improvements,Design,2032-08-07T09:00:00.000,Forecast,0,,2024-02-06T00:00:00.000
+202405,DEP,569,HVR-230 - Hillview Reservoir Flow Control Improvements,Design,2032-08-07T00:00:00.000,Forecast,0,,2024-07-23T00:00:00.000
+202409,DEP,569,HVR-230 - Hillview Reservoir Flow Control Improvements,Design,2032-08-07T00:00:00.000,Forecast,0,,2024-11-14T00:00:00.000
+202501,DEP,569,HVR-230 - Hillview Reservoir Flow Control Improvements,Design,2032-08-07T00:00:00.000,Forecast,0,,2025-03-07T00:00:00.000
+202505,DEP,569,HVR-230 - Hillview Reservoir Flow Control Improvements,Design,2032-08-07T00:00:00.000,Forecast,0,,2025-06-20T00:00:00.000
+202509,DEP,569,HVR-230 - Hillview Reservoir Flow Control Improvements,Design,2032-08-07T00:00:00.000,Forecast,0,,2025-11-05T00:00:00.000
+202601,DEP,569,HVR-230 - Hillview Reservoir Flow Control Improvements,Design,2032-09-12T00:00:00.000,Forecast,36,PROJECT DELAYED DUE TO CHANGES IN SCOPE/DESIGN,2026-04-23T00:00:00.000
+202605,DEP,569,HVR-230 - Hillview Reservoir Flow Control Improvements,Design,2033-07-22T00:00:00.000,Forecast,313,PROJECT DELAYED DUE TO CHANGES IN SCOPE/DESIGN,2026-06-26T00:00:00.000
+202609,DEP,569,HVR-230 - Hillview Reservoir Flow Control Improvements,Construction Procurement,2033-06-30T00:00:00.000,Forecast,-22,,2026-12-02T00:00:00.000
+202305,DEP,574,CAT-212C - Schoharie Reservoir Low Level Outlet,Construction,2024-06-30T00:00:00.000,Forecast,,,2023-07-07T00:00:00.000
+202309,DEP,574,CAT-212C - Schoharie Reservoir Low Level Outlet,Construction,2024-04-30T07:00:00.000,Forecast,-61,,2024-02-06T00:00:00.000
+202401,DEP,574,CAT-212C - Schoharie Reservoir Low Level Outlet,Construction,2024-06-30T00:00:00.000,Forecast,61,,2024-05-08T00:00:00.000
+202405,DEP,574,CAT-212C - Schoharie Reservoir Low Level Outlet,Construction,2024-09-23T00:00:00.000,Forecast,85,,2024-07-23T00:00:00.000
+202409,DEP,574,CAT-212C - Schoharie Reservoir Low Level Outlet,Construction,2025-07-01T00:00:00.000,Forecast,281,PROJECT DELAYED DUE TO CHANGES IN SCOPE/DESIGN,2024-11-14T00:00:00.000
+202501,DEP,574,CAT-212C - Schoharie Reservoir Low Level Outlet,Construction,2025-07-01T00:00:00.000,Forecast,0,,2025-03-07T00:00:00.000
+202505,DEP,574,CAT-212C - Schoharie Reservoir Low Level Outlet,Construction,2025-07-01T00:00:00.000,Forecast,0,,2025-06-20T00:00:00.000
+202509,DEP,574,CAT-212C - Schoharie Reservoir Low Level Outlet,Close-out,2025-10-04T00:00:00.000,Actual,95,,2025-11-05T00:00:00.000
+202305,DEP,575,CAT-212E - Gilboa Dam Site Restoration,Design,2027-02-21T16:00:00.000,Forecast,,,2023-07-07T00:00:00.000
+202309,DEP,575,CAT-212E - Gilboa Dam Site Restoration,Construction Procurement,2028-04-05T16:00:00.000,Forecast,409,,2024-02-06T00:00:00.000
+202401,DEP,575,CAT-212E - Gilboa Dam Site Restoration,Construction Procurement,2028-04-16T00:00:00.000,Forecast,11,,2024-05-08T00:00:00.000
+202405,DEP,575,CAT-212E - Gilboa Dam Site Restoration,Construction Procurement,2028-04-16T00:00:00.000,Forecast,0,,2024-07-23T00:00:00.000
+202409,DEP,575,CAT-212E - Gilboa Dam Site Restoration,Construction,2028-05-12T00:00:00.000,Forecast,26,PROJECT DELAYED DUE TO BUDGETARY CONSTRAINTS,2024-11-14T00:00:00.000
+202501,DEP,575,CAT-212E - Gilboa Dam Site Restoration,Construction,2028-05-13T00:00:00.000,Forecast,1,PROJECT DELAYED DUE TO CHANGES IN SCOPE/DESIGN,2025-03-07T00:00:00.000
+202505,DEP,575,CAT-212E - Gilboa Dam Site Restoration,Construction,2028-05-11T00:00:00.000,Forecast,-2,,2025-06-20T00:00:00.000
+202509,DEP,575,CAT-212E - Gilboa Dam Site Restoration,Construction,2028-04-27T00:00:00.000,Forecast,-14,,2025-11-05T00:00:00.000
+202601,DEP,575,CAT-212E - Gilboa Dam Site Restoration,Construction,2028-05-08T00:00:00.000,Forecast,11,PROJECT DELAYED DUE TO UNFORESEEN SITE/FIELD CONDITION,2026-04-23T00:00:00.000
+202605,DEP,575,CAT-212E - Gilboa Dam Site Restoration,Construction,2028-05-08T00:00:00.000,Forecast,0,,2026-06-26T00:00:00.000
+202609,DEP,575,CAT-212E - Gilboa Dam Site Restoration,Construction,2028-05-07T00:00:00.000,Forecast,-1,,2026-12-02T00:00:00.000
+202305,DEP,591,CSO-GC-SUPER-OH-CP1 - Owls Head CSO Facility- Demolition and Site Preparation,Construction Procurement,2025-02-09T08:00:00.000,Forecast,,,2023-07-07T00:00:00.000
+202309,DEP,591,CSO-GC-SUPER-OH-CP1 - Owls Head CSO Facility- Demolition and Site Preparation,Construction,2024-09-30T09:00:00.000,Forecast,-132,,2024-02-06T00:00:00.000
+202401,DEP,591,CSO-GC-SUPER-OH-CP1 - Owls Head CSO Facility- Demolition and Site Preparation,Construction,2024-09-30T00:00:00.000,Forecast,0,,2024-05-08T00:00:00.000
+202405,DEP,591,CSO-GC-SUPER-OH-CP1 - Owls Head CSO Facility- Demolition and Site Preparation,Construction,2024-09-30T00:00:00.000,Forecast,0,,2024-07-23T00:00:00.000
+202409,DEP,591,CSO-GC-SUPER-OH-CP1 - Owls Head CSO Facility- Demolition and Site Preparation,Construction,2025-02-22T00:00:00.000,Forecast,145,,2024-11-14T00:00:00.000
+202501,DEP,591,CSO-GC-SUPER-OH-CP1 - Owls Head CSO Facility- Demolition and Site Preparation,Construction,2025-03-25T00:00:00.000,Forecast,31,PROJECT DELAYED DUE TO UNFORESEEN SITE/FIELD CONDITION,2025-03-07T00:00:00.000
+202505,DEP,591,CSO-GC-SUPER-OH-CP1 - Owls Head CSO Facility- Demolition and Site Preparation,Close-out,2025-05-19T00:00:00.000,Actual,55,,2025-06-20T00:00:00.000
+202305,DEP,592,CSO-GC-SUPER-OH-CP2 - Owls Head CSO Facility- Excavation and Foundation,Design,2028-02-29T09:00:00.000,Forecast,,,2023-07-07T00:00:00.000
+202309,DEP,592,CSO-GC-SUPER-OH-CP2 - Owls Head CSO Facility- Excavation and Foundation,Construction Procurement,2027-07-31T08:00:00.000,Forecast,-213,,2024-02-06T00:00:00.000
+202401,DEP,592,CSO-GC-SUPER-OH-CP2 - Owls Head CSO Facility- Excavation and Foundation,Construction Procurement,2027-07-31T00:00:00.000,Forecast,0,,2024-05-08T00:00:00.000
+202405,DEP,592,CSO-GC-SUPER-OH-CP2 - Owls Head CSO Facility- Excavation and Foundation,Construction,2027-07-29T00:00:00.000,Forecast,-2,,2024-07-23T00:00:00.000
+202409,DEP,592,CSO-GC-SUPER-OH-CP2 - Owls Head CSO Facility- Excavation and Foundation,Construction,2027-07-29T00:00:00.000,Forecast,0,,2024-11-14T00:00:00.000
+202501,DEP,592,CSO-GC-SUPER-OH-CP2 - Owls Head CSO Facility- Excavation and Foundation,Construction,2027-07-29T00:00:00.000,Forecast,0,,2025-03-07T00:00:00.000
+202505,DEP,592,CSO-GC-SUPER-OH-CP2 - Owls Head CSO Facility- Excavation and Foundation,Construction,2027-07-29T00:00:00.000,Forecast,0,,2025-06-20T00:00:00.000
+202509,DEP,592,CSO-GC-SUPER-OH-CP2 - Owls Head CSO Facility- Excavation and Foundation,Construction,2027-07-29T00:00:00.000,Forecast,0,,2025-11-05T00:00:00.000
+202601,DEP,592,CSO-GC-SUPER-OH-CP2 - Owls Head CSO Facility- Excavation and Foundation,Construction,2027-07-29T00:00:00.000,Forecast,0,,2026-04-23T00:00:00.000
+202605,DEP,592,CSO-GC-SUPER-OH-CP2 - Owls Head CSO Facility- Excavation and Foundation,Construction,2027-07-29T00:00:00.000,Forecast,0,,2026-06-26T00:00:00.000
+202609,DEP,592,CSO-GC-SUPER-OH-CP2 - Owls Head CSO Facility- Excavation and Foundation,Construction,2027-07-29T00:00:00.000,Forecast,0,,2026-12-02T00:00:00.000
+202305,DEP,593,CSO-GC-SUPER-OH-CP3 - Owls Head CSO Facility- Structures and Conveyance,Pre-Design,2031-01-01T09:00:00.000,Forecast,,,2023-07-07T00:00:00.000
+202309,DEP,593,CSO-GC-SUPER-OH-CP3 - Owls Head CSO Facility- Structures and Conveyance,Design,2029-01-31T08:00:00.000,Forecast,-700,,2024-02-06T00:00:00.000
+202401,DEP,593,CSO-GC-SUPER-OH-CP3 - Owls Head CSO Facility- Structures and Conveyance,Design,2029-01-31T08:00:00.000,Forecast,0,,2024-02-06T00:00:00.000
+202405,DEP,593,CSO-GC-SUPER-OH-CP3 - Owls Head CSO Facility- Structures and Conveyance,Design,2029-01-31T00:00:00.000,Forecast,0,,2024-07-23T00:00:00.000
+202409,DEP,593,CSO-GC-SUPER-OH-CP3 - Owls Head CSO Facility- Structures and Conveyance,Pre-Design,2029-02-01T00:00:00.000,Forecast,1,,2024-11-14T00:00:00.000
+202501,DEP,593,CSO-GC-SUPER-OH-CP3 - Owls Head CSO Facility- Structures and Conveyance,Pre-Design,2029-02-01T00:00:00.000,Forecast,0,,2025-03-07T00:00:00.000
+202505,DEP,593,CSO-GC-SUPER-OH-CP3 - Owls Head CSO Facility- Structures and Conveyance,Design,2029-02-01T00:00:00.000,Forecast,0,,2025-06-20T00:00:00.000
+202509,DEP,593,CSO-GC-SUPER-OH-CP3 - Owls Head CSO Facility- Structures and Conveyance,Design,2029-08-27T00:00:00.000,Forecast,207,PROJECT DELAYED DUE TO CHANGES IN SCOPE/DESIGN,2025-11-05T00:00:00.000
+202601,DEP,593,CSO-GC-SUPER-OH-CP3 - Owls Head CSO Facility- Structures and Conveyance,Design,2029-02-01T00:00:00.000,Forecast,-207,,2026-04-23T00:00:00.000
+202605,DEP,593,CSO-GC-SUPER-OH-CP3 - Owls Head CSO Facility- Structures and Conveyance,Construction Procurement,2029-09-06T00:00:00.000,Forecast,217,PROJECT DELAYED DUE TO CHANGES IN SCOPE/DESIGN,2026-06-26T00:00:00.000
+202609,DEP,593,CSO-GC-SUPER-OH-CP3 - Owls Head CSO Facility- Structures and Conveyance,Construction Procurement,2030-09-26T00:00:00.000,Forecast,385,PROJECT DELAYED DUE TO CHANGES IN SCOPE/DESIGN,2026-12-02T00:00:00.000
+202405,DEP,5511,PS-316 - Reconstruction of Avenue U Pumping Station,Design,2028-04-27T00:00:00.000,Forecast,,,2024-07-23T00:00:00.000
+202409,DEP,5511,PS-316 - Reconstruction of Avenue U Pumping Station,Design,2028-05-05T00:00:00.000,Forecast,8,PROJECT DELAYED PENDING APPROVAL OF NECESSARY PERMITS,2024-11-14T00:00:00.000
+202501,DEP,5511,PS-316 - Reconstruction of Avenue U Pumping Station,Design,2028-10-12T00:00:00.000,Forecast,160,PROJECT DELAYED DUE TO CHANGES IN SCOPE/DESIGN,2025-03-07T00:00:00.000
+202505,DEP,5511,PS-316 - Reconstruction of Avenue U Pumping Station,Construction Procurement,2028-12-14T00:00:00.000,Forecast,63,,2025-06-20T00:00:00.000
+202509,DEP,5511,PS-316 - Reconstruction of Avenue U Pumping Station,Construction Procurement,2029-02-03T00:00:00.000,Forecast,51,PROJECT DELAYED DUE TO CHANGES IN SCOPE/DESIGN,2025-11-05T00:00:00.000
+202601,DEP,5511,PS-316 - Reconstruction of Avenue U Pumping Station,Construction Procurement,2031-11-24T00:00:00.000,Forecast,1024,PROJECT DELAYED DUE TO CHANGES IN SCOPE/DESIGN,2026-04-23T00:00:00.000
+202605,DEP,5511,PS-316 - Reconstruction of Avenue U Pumping Station,Construction Procurement,2031-11-24T00:00:00.000,Forecast,0,,2026-06-26T00:00:00.000
+202609,DEP,5511,PS-316 - Reconstruction of Avenue U Pumping Station,Construction Procurement,2032-03-15T00:00:00.000,Forecast,112,PROJECT DELAYED PENDING RESOLUTION OF LEGAL ISSUES,2026-12-02T00:00:00.000
+202501,DEP,5737,GI - GREEN INFRASTRUCTURE ONSITE CONSTRUCTION CONTRACTS,Construction Procurement,2027-04-01T00:00:00.000,Forecast,,,2025-03-07T00:00:00.000
+202505,DEP,5737,GI - GREEN INFRASTRUCTURE ONSITE CONSTRUCTION CONTRACTS,Construction Procurement,2027-04-01T00:00:00.000,Forecast,0,,2025-06-20T00:00:00.000
+202509,DEP,5737,GI - GREEN INFRASTRUCTURE ONSITE CONSTRUCTION CONTRACTS,Construction Procurement,2027-04-01T00:00:00.000,Forecast,0,,2025-11-05T00:00:00.000
+202601,DEP,5737,GI - GREEN INFRASTRUCTURE ONSITE CONSTRUCTION CONTRACTS,Construction Procurement,2027-04-01T00:00:00.000,Forecast,0,,2026-04-23T00:00:00.000
+202605,DEP,5737,GI - GREEN INFRASTRUCTURE ONSITE CONSTRUCTION CONTRACTS,Construction,2027-04-01T00:00:00.000,Forecast,0,,2026-06-26T00:00:00.000
+202609,DEP,5737,GI - GREEN INFRASTRUCTURE ONSITE CONSTRUCTION CONTRACTS,Construction,2027-07-08T00:00:00.000,Forecast,98,PROJECT DELAYED DUE TO UNFORESEEN SITE/FIELD CONDITION,2026-12-02T00:00:00.000
+202305,DPR,2911,Citywide Multipurpose Play Area and Sports Court Pavement Reconstruction (CNYG-1120M),Construction,2026-03-13T00:00:00.000,Forecast,,,2023-06-21T00:00:00.000
+202309,DPR,2911,Citywide Multipurpose Play Area and Sports Court Pavement Reconstruction (CNYG-1120M),Construction,2026-03-13T00:00:00.000,Forecast,0,,2024-02-23T00:00:00.000
+202401,DPR,2911,Citywide Multipurpose Play Area and Sports Court Pavement Reconstruction (CNYG-1120M),Construction,2026-03-13T00:00:00.000,Forecast,0,,2024-04-22T00:00:00.000
+202405,DPR,2911,Citywide Multipurpose Play Area and Sports Court Pavement Reconstruction (CNYG-1120M),Construction,2026-03-13T00:00:00.000,Forecast,0,,2024-07-17T00:00:00.000
+202409,DPR,2911,Citywide Multipurpose Play Area and Sports Court Pavement Reconstruction (CNYG-1120M),Construction,2026-03-13T00:00:00.000,Forecast,0,,2024-11-01T00:00:00.000
+202501,DPR,2911,Citywide Multipurpose Play Area and Sports Court Pavement Reconstruction (CNYG-1120M),Construction,2026-03-13T00:00:00.000,Forecast,0,,2024-03-03T00:00:00.000
+202505,DPR,2911,Citywide Multipurpose Play Area and Sports Court Pavement Reconstruction (CNYG-1120M),Construction,2026-03-13T00:00:00.000,Forecast,0,,2025-06-02T00:00:00.000
+202509,DPR,2911,Citywide Multipurpose Play Area and Sports Court Pavement Reconstruction (CNYG-1120M),Construction,2026-03-13T00:00:00.000,Forecast,0,,2025-10-30T00:00:00.000
+202601,DPR,2911,Citywide Multipurpose Play Area and Sports Court Pavement Reconstruction (CNYG-1120M),Construction,2026-03-13T00:00:00.000,Forecast,0,,2026-03-31T00:00:00.000
+202605,DPR,2911,Citywide Multipurpose Play Area and Sports Court Pavement Reconstruction (CNYG-1120M),Close-out,2026-03-13T00:00:00.000,Actual,0,,2026-06-24T00:00:00.000
+202305,DPR,3045,Citywide Pavement Reconstruction (CNYG-1622M),Construction Procurement,2027-05-28T00:00:00.000,Forecast,,,2023-06-21T00:00:00.000
+202309,DPR,3045,Citywide Pavement Reconstruction (CNYG-1622M),Construction,2026-10-30T01:00:00.000,Forecast,-210,,2024-02-23T00:00:00.000
+202401,DPR,3045,Citywide Pavement Reconstruction (CNYG-1622M),Construction,2026-10-30T01:00:00.000,Forecast,0,,2024-04-22T00:00:00.000
+202405,DPR,3045,Citywide Pavement Reconstruction (CNYG-1622M),Construction,2026-10-30T01:00:00.000,Forecast,0,,2024-07-17T00:00:00.000
+202409,DPR,3045,Citywide Pavement Reconstruction (CNYG-1622M),Construction,2026-10-30T01:00:00.000,Forecast,0,,2024-11-01T00:00:00.000
+202501,DPR,3045,Citywide Pavement Reconstruction (CNYG-1622M),Construction,2026-10-30T01:00:00.000,Forecast,0,,2024-03-03T00:00:00.000
+202505,DPR,3045,Citywide Pavement Reconstruction (CNYG-1622M),Construction,2026-10-30T01:00:00.000,Forecast,0,,2025-06-02T00:00:00.000
+202509,DPR,3045,Citywide Pavement Reconstruction (CNYG-1622M),Construction,2026-10-30T00:00:00.000,Forecast,0,,2025-10-30T00:00:00.000
+202601,DPR,3045,Citywide Pavement Reconstruction (CNYG-1622M),Construction,2026-10-30T00:00:00.000,Forecast,0,,2026-03-31T00:00:00.000
+202605,DPR,3045,Citywide Pavement Reconstruction (CNYG-1622M),Construction,2026-10-30T00:00:00.000,Forecast,0,,2026-06-24T00:00:00.000
+202609,DPR,3045,Citywide Pavement Reconstruction (CNYG-1622M),Close-out,2026-06-30T00:00:00.000,Actual,-122,,2026-11-05T00:00:00.000
+202305,DPR,3070,Citywide Pavement Reconstruction (CNYG-3922M),Construction Procurement,2027-08-28T00:00:00.000,Forecast,,,2023-06-21T00:00:00.000
+202309,DPR,3070,Citywide Pavement Reconstruction (CNYG-3922M),Construction Procurement,2028-02-24T00:00:00.000,Forecast,180,,2024-02-23T00:00:00.000
+202401,DPR,3070,Citywide Pavement Reconstruction (CNYG-3922M),Construction Procurement,2028-02-24T00:00:00.000,Forecast,0,,2024-04-22T00:00:00.000
+202405,DPR,3070,Citywide Pavement Reconstruction (CNYG-3922M),Construction Procurement,2028-05-27T01:00:00.000,Forecast,93,,2024-07-17T00:00:00.000
+202409,DPR,3070,Citywide Pavement Reconstruction (CNYG-3922M),Construction Procurement,2028-03-07T00:00:00.000,Forecast,-81,,2024-11-01T00:00:00.000
+202501,DPR,3070,Citywide Pavement Reconstruction (CNYG-3922M),Construction,2024-09-08T00:00:00.000,Forecast,-1276,,2024-03-03T00:00:00.000
+202505,DPR,3070,Citywide Pavement Reconstruction (CNYG-3922M),Construction,2024-09-08T00:00:00.000,Forecast,0,,2025-06-02T00:00:00.000
+202509,DPR,3070,Citywide Pavement Reconstruction (CNYG-3922M),Construction,2027-10-21T00:00:00.000,Forecast,1138,,2025-10-30T00:00:00.000
+202601,DPR,3070,Citywide Pavement Reconstruction (CNYG-3922M),Construction,2024-09-08T00:00:00.000,Forecast,-1138,,2026-03-31T00:00:00.000
+202605,DPR,3070,Citywide Pavement Reconstruction (CNYG-3922M),Construction,2024-09-08T00:00:00.000,Forecast,0,,2026-06-24T00:00:00.000
+202609,DPR,3070,Citywide Pavement Reconstruction (CNYG-3922M),Construction,2024-09-08T00:00:00.000,Forecast,0,,2026-11-05T00:00:00.000
+202401,DPR,4896,Betsy Head Park Public Restroom Building Construction,Close-out,2023-05-24T00:00:00.000,Actual,,,2024-04-22T00:00:00.000
+202401,DPR,5086,Queens General Site Work (QG-112M),Close-out,2014-10-15T00:00:00.000,Actual,,,2024-04-22T00:00:00.000
+202401,DPR,5089,Bronx General Site Work (XG-508M),Close-out,2014-07-09T00:00:00.000,Actual,,,2024-04-22T00:00:00.000
+202401,DPR,5331,Delphin H. Greene Playground Reconstruction,Pre-Design,,Forecast,,,2024-04-22T00:00:00.000
+202405,DPR,5331,Delphin H. Greene Playground Reconstruction,Pre-Design,,Forecast,,,2024-07-17T00:00:00.000
+202409,DPR,5331,Delphin H. Greene Playground Reconstruction,Pre-Design,,Forecast,,,2024-11-01T00:00:00.000
+202501,DPR,5331,Delphin H. Greene Playground Reconstruction,Pre-Design,,Forecast,,,2024-03-03T00:00:00.000
+202505,DPR,5331,Delphin H. Greene Playground Reconstruction,Pre-Design,,Forecast,,,2025-06-02T00:00:00.000
+202509,DPR,5331,Delphin H. Greene Playground Reconstruction,Design,2029-07-06T00:00:00.000,Forecast,,,2025-10-30T00:00:00.000
+202601,DPR,5331,Delphin H. Greene Playground Reconstruction,Design,2029-07-06T00:00:00.000,Forecast,0,,2026-03-31T00:00:00.000
+202605,DPR,5331,Delphin H. Greene Playground Reconstruction,Design,2029-07-06T00:00:00.000,Forecast,0,,2026-06-24T00:00:00.000
+202609,DPR,5331,Delphin H. Greene Playground Reconstruction,Design,2029-09-05T00:00:00.000,Forecast,61,PROJECT DELAYED PENDING APPROVAL OF NECESSARY PERMITS,2026-11-05T00:00:00.000
+202401,DPR,5333,24 Sycamores Playground Handball Court Reconstruction,Pre-Design,,Forecast,,,2024-04-22T00:00:00.000
+202405,DPR,5333,24 Sycamores Playground Handball Court Reconstruction,Pre-Design,,Forecast,,,2024-07-17T00:00:00.000
+202409,DPR,5333,"24 Sycamores Playground Handball, Basketball and Play Equipment Reconstruction",Pre-Design,,Forecast,,,2024-11-01T00:00:00.000
+202501,DPR,5333,"24 Sycamores Playground Handball, Basketball and Play Equipment Reconstruction",Pre-Design,,Forecast,,,2024-03-03T00:00:00.000
+202505,DPR,5333,"24 Sycamores Playground Handball, Basketball and Play Equipment Reconstruction",Design,2029-02-17T00:00:00.000,Forecast,,,2025-06-02T00:00:00.000
+202509,DPR,5333,"24 Sycamores Playground Handball, Basketball and Play Equipment Reconstruction",Design,2029-02-17T00:00:00.000,Forecast,0,,2025-10-30T00:00:00.000
+202601,DPR,5333,"24 Sycamores Playground Handball, Basketball and Play Equipment Reconstruction",Design,2029-05-18T00:00:00.000,Forecast,90,PROJECT DELAYED PENDING APPROVAL OF NECESSARY PERMITS,2026-03-31T00:00:00.000
+202605,DPR,5333,"24 Sycamores Playground Handball, Basketball and Play Equipment Reconstruction",Design,2029-05-18T00:00:00.000,Forecast,0,,2026-06-24T00:00:00.000
+202609,DPR,5333,"24 Sycamores Playground Handball, Basketball and Play Equipment Reconstruction",Design,2029-09-19T00:00:00.000,Forecast,124,PROJECT DELAYED DUE TO UNFORESEEN SITE/FIELD CONDITION,2026-11-05T00:00:00.000
+202401,DPR,5397,Shore Park Parkway Promenade and 4th Avenue Entrance Greenway Reconstruction,Pre-Design,,Forecast,,,2024-04-22T00:00:00.000
+202405,DPR,5397,Shore Park Parkway Promenade and 4th Avenue Entrance Greenway Reconstruction,Design,2028-06-26T01:00:00.000,Forecast,,,2024-07-17T00:00:00.000
+202409,DPR,5397,Shore Park Parkway Promenade and 4th Avenue Entrance Greenway Reconstruction,Design,2028-06-26T01:00:00.000,Forecast,0,,2024-11-01T00:00:00.000
+202501,DPR,5397,Shore Park Parkway Promenade and 4th Avenue Entrance Greenway Reconstruction,Design,2028-06-26T01:00:00.000,Forecast,0,,2024-03-03T00:00:00.000
+202505,DPR,5397,Shore Park Parkway Promenade and 4th Avenue Entrance Greenway Reconstruction,Design,2028-06-26T01:00:00.000,Forecast,0,,2025-06-02T00:00:00.000
+202509,DPR,5397,Shore Park Parkway Promenade and 4th Avenue Entrance Greenway Reconstruction,Design,2029-10-25T00:00:00.000,Forecast,486,PROJECT DELAYED DUE TO CHANGES IN SCOPE/DESIGN,2025-10-30T00:00:00.000
+202601,DPR,5397,Shore Park Parkway Promenade and 4th Avenue Entrance Greenway Reconstruction,Design,2029-10-25T00:00:00.000,Forecast,0,,2026-03-31T00:00:00.000
+202605,DPR,5397,Shore Park Parkway Promenade and 4th Avenue Entrance Greenway Reconstruction,Design,2029-10-25T00:00:00.000,Forecast,0,,2026-06-24T00:00:00.000
+202609,DPR,5397,Shore Park Parkway Promenade and 4th Avenue Entrance Greenway Reconstruction,Design,2029-10-25T00:00:00.000,Forecast,0,,2026-11-05T00:00:00.000
+202509,DPR,7224,Broadway Malls Reconstruction,Pre-Design,,Forecast,,,2025-10-30T00:00:00.000
+202601,DPR,7224,Broadway Malls Reconstruction,Pre-Design,,Forecast,,,2026-03-31T00:00:00.000
+202605,DPR,7224,Broadway Malls Reconstruction,Pre-Design,,Forecast,,,2026-06-24T00:00:00.000
+202609,DPR,7224,Broadway Malls Reconstruction,Pre-Design,,Forecast,,,2026-11-05T00:00:00.000
+202605,DPR,7640,Pelham Bay Park Turtle Cove Shoreline Restoration,Pre-Design,,Forecast,,,2026-06-24T00:00:00.000
+202609,DPR,7640,Pelham Bay Park Turtle Cove Shoreline Restoration,Pre-Design,,Forecast,,,2026-11-05T00:00:00.000
+202501,DSNY,5800,DSNY 1155-1157 Commerce Ave Bronx - Rehabilitation,Pre-Design,,Forecast,,,2025-03-19T00:00:00.000
+202505,DSNY,5800,DSNY 1155-1157 Commerce Ave Bronx - Rehabilitation,Pre-Design,,Forecast,,,2025-06-17T00:00:00.000
+202305,EDC,64,Raise Shorelines Citywide,Construction,2026-12-31T00:00:00.000,Forecast,,,2023-06-20T00:00:00.000
+202309,EDC,64,Raise Shorelines Citywide,Construction,2026-12-31T00:00:00.000,Forecast,0,,2024-01-23T00:00:00.000
+202401,EDC,64,Raise Shorelines Citywide,Construction,2026-12-31T00:00:00.000,Forecast,0,,2024-04-26T00:00:00.000
+202405,EDC,64,Raise Shorelines Citywide,Construction,2026-12-31T00:00:00.000,Forecast,0,,2024-07-15T00:00:00.000
+202409,EDC,64,Raise Shorelines Citywide,Construction,2026-12-31T00:00:00.000,Forecast,0,,2024-11-04T00:00:00.000
+202501,EDC,64,Raise Shorelines Citywide,Construction,2026-12-31T00:00:00.000,Forecast,0,,2025-03-13T00:00:00.000
+202505,EDC,64,Raise Shorelines Citywide,Construction,2026-12-31T00:00:00.000,Forecast,0,,2025-06-18T00:00:00.000
+202509,EDC,64,Raise Shorelines Citywide,Construction,2028-12-31T00:00:00.000,Forecast,731,PROJECT DELAYED DUE TO CHANGES IN SCOPE/DESIGN,2025-11-17T00:00:00.000
+202601,EDC,64,Raise Shorelines Citywide,On Hold,2028-12-31T00:00:00.000,Forecast,0,,2026-03-06T00:00:00.000
+202605,EDC,64,Raise Shorelines Citywide,Construction,2031-12-31T00:00:00.000,Forecast,1095,PROJECT DELAYED DUE TO CHANGES IN SCOPE/DESIGN,2026-07-08T00:00:00.000
+202609,EDC,64,Raise Shorelines Citywide,Construction,2031-12-31T00:00:00.000,Forecast,0,,2026-10-08T00:00:00.000
+202601,EDC,7366,BAT Building B Elevator Improvements,Construction,2027-12-31T00:00:00.000,Forecast,,,2026-03-06T00:00:00.000
+202605,EDC,7366,BAT Building B Elevator Improvements,Construction,2027-12-31T00:00:00.000,Forecast,0,,2026-07-08T00:00:00.000
+202609,EDC,7366,BAT Building B Elevator Improvements,Construction,2027-12-31T00:00:00.000,Forecast,0,,2026-10-08T00:00:00.000
+202305,FDNY,3461,Generator  - EC16,Design,2024-09-01T00:00:00.000,Forecast,,,2023-06-22T00:00:00.000
+202309,FDNY,3461,Generator  - EC16,Design,2025-07-30T00:00:00.000,Forecast,332,,2024-01-19T00:00:00.000
+202401,FDNY,3461,Generator  - EC16,Design,2024-04-30T00:00:00.000,Forecast,-456,,2024-04-12T00:00:00.000
+202405,FDNY,3461,Generator  - EC16,Design,2025-08-30T00:00:00.000,Forecast,487,PROJECT DELAYED DUE TO BUDGETARY CONSTRAINTS,2024-09-04T00:00:00.000
+202409,FDNY,3461,Generator  - EC16,Design,2025-08-30T00:00:00.000,Forecast,0,,2024-11-08T00:00:00.000
+202501,FDNY,3461,Generator  - EC16,Design,2026-01-01T00:00:00.000,Forecast,124,PROJECT DELAYED DUE TO CHANGES IN SCOPE/DESIGN,2025-03-19T00:00:00.000
+202505,FDNY,3461,Generator  - EC16,Construction Procurement,3026-05-01T00:00:00.000,Forecast,365362,PROJECT DELAYED DUE TO BUDGETARY CONSTRAINTS,2025-07-03T00:00:00.000
+202509,FDNY,3461,Generator  - EC16,Construction Procurement,,Forecast,,,2025-11-03T00:00:00.000
+202601,FDNY,3461,Generator  - EC16,Construction,2027-03-01T00:00:00.000,Forecast,-364938,,2026-04-23T00:00:00.000
+202605,FDNY,3461,Generator  - EC16,Construction,2027-03-01T00:00:00.000,Forecast,0,,2026-07-10T00:00:00.000
+202609,FDNY,3461,Generator  - EC16,Construction,2027-05-01T00:00:00.000,Forecast,61,,2026-11-16T00:00:00.000
+202405,FDNY,5553,HURRICANE SANDY HAZMAT MITIGATION - EC246,Design,2025-12-31T00:00:00.000,Forecast,,,2024-09-04T00:00:00.000
+202409,FDNY,5553,HURRICANE SANDY HAZMAT MITIGATION - EC246,Construction,2025-02-28T00:00:00.000,Forecast,-306,,2024-11-08T00:00:00.000
+202501,FDNY,5553,HURRICANE SANDY HAZMAT MITIGATION - EC246,Construction,2025-05-01T00:00:00.000,Forecast,62,PROJECT DELAYED DUE TO SCHEDULING OF UTILITY WORK,2025-03-19T00:00:00.000
+202505,FDNY,5553,HURRICANE SANDY HAZMAT MITIGATION - EC246,Construction,2025-05-01T00:00:00.000,Actual,0,,2025-07-03T00:00:00.000

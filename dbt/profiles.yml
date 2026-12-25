@@ -1,0 +1,9 @@
+# Settings only. Secrets come from environment variables and are never written here.
+buildops:
+  target: local
+  outputs:
+    local:
+      type: duckdb
+      path: "{{ env_var('BUILDOPS_DB', '../data/warehouse/buildops.duckdb') }}"
+      schema: main
+      threads: 4

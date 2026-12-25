@@ -1,0 +1,91 @@
+version: 2
+
+models:
+  - name: dim_projects
+    description: One row per project, as it stood in the last report that listed it.
+    columns:
+      - {name: project_key, description: Agency and project number., data_tests: [unique, not_null]}
+      - {name: project_id, description: The city's FMS ID. Two agencies can each have a part under the same number.}
+      - {name: in_latest_report, description: False when the project has left the reports., data_tests: [not_null]}
+
+  - name: dim_schedules
+    description: One row per schedule, as last reported.
+    columns:
+      - {name: schedule_key, data_tests: [unique, not_null]}
+
+  - name: project_schedules
+    description: Links projects and schedules. Use it to go from one to the other, never to add up budgets.
+    columns:
+      - {name: project_schedule_key, data_tests: [unique, not_null]}
+      - name: project_key
+        data_tests:
+          - relationships:
+              arguments: {to: ref('dim_projects'), field: project_key}
+      - name: schedule_key
+        data_tests:
+          - relationships:
+              arguments: {to: ref('dim_schedules'), field: schedule_key}
+              # The city leaves 8 schedules out of its schedule history. More than that would be news.
+              config: {severity: error, warn_if: ">8", error_if: ">50"}
+
+  - name: fct_project_budgets
+    description: Budget and spending per report and project. Can be added up within one report.
+    columns:
+      - {name: project_report_key, data_tests: [unique, not_null]}
+      - name: project_key
+        data_tests:
+          - relationships:
+              arguments: {to: ref('dim_projects'), field: project_key}
+      - {name: budget_change, description: Change since the project's previous report. Empty for its first one.}
+
+  - name: fct_budget_growth
+    description: >
+      First against last budget of every project in the reports. Growth is not the same as overspending:
+      the city may have added work.
+    columns:
+      - {name: project_key, data_tests: [unique, not_null]}
+      - {name: is_comparable, description: "In at least two reports, with a first budget above zero."}
+      - {name: grew_over_10_percent, description: Empty when the project is not comparable.}
+      - {name: oldest_known_budget, description: From the city's history table. Missing for most ended projects.}
+
+  - name: fct_schedule_changes
+    description: Every move of a completion date between two neighbouring reports.
+    columns:
+      - {name: schedule_report_key, data_tests: [unique, not_null]}
+      - {name: days_moved, description: Above zero is later., data_tests: [not_null]}
+
+  - name: fct_schedule_delays
+    description: First against last completion date of every schedule.
+    columns:
+      - name: schedule_key
+        data_tests:
+          - unique
+          - not_null
+          - relationships:
+              arguments: {to: ref('dim_schedules'), field: schedule_key}
+      - {name: is_delayed, description: Moved more than 30 days later. Empty with fewer than two dates.}
+
+  - name: agg_agencies
+    description: Budget, growth and delay per agency.
+    columns:
+      - {name: agency, data_tests: [unique, not_null]}
+
+unit_tests:
+  - name: delay_is_first_against_last_date
+    description: A date that moves back and forth counts once, from first to last. 30 days is not yet a delay.
+    model: fct_schedule_delays
+    given:
+      - input: ref('int_schedule_reports')
+        rows:
+          - {schedule_key: A, report_id: '202305', completion_date: '2024-01-01', is_finished: false}
+          - {schedule_key: A, report_id: '202309', completion_date: '2026-01-01', is_finished: false}
+          - {schedule_key: A, report_id: '202401', completion_date: '2024-02-01', is_finished: true}
+          - {schedule_key: B, report_id: '202305', completion_date: '2024-01-01', is_finished: false}
+          - {schedule_key: B, report_id: '202309', completion_date: '2024-01-31', is_finished: false}
+          - {schedule_key: C, report_id: '202305', completion_date: '2024-01-01', is_finished: false}
+          - {schedule_key: C, report_id: '202309', completion_date: null, is_finished: false}
+    expect:
+      rows:
+        - {schedule_key: A, days_moved: 31, is_delayed: true, is_finished: true}
+        - {schedule_key: B, days_moved: 30, is_delayed: false, is_finished: false}
+        - {schedule_key: C, days_moved: 0, is_delayed: null, is_finished: false}
